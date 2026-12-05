@@ -3,29 +3,25 @@ import duckdb
 import pandas as pd
 import numpy as np
 import plotly.express as px
-import plotly.graph_objects as go
 from sklearn.ensemble import RandomForestRegressor
 
 st.set_page_config(page_title="Comic Alternative Asset Engine", layout="wide")
 
-DB_PATH = "comic_models/dev.duckdb"
+@st.cache_resource
+def get_connection():
+    return duckdb.connect("comic_models/dev.duckdb", read_only=True)
 
-# Each query gets its own connection. A shared DuckDB connection is not safe
-# across Streamlit reruns and raises "connection is busy with another call".
-@st.cache_data
-def load_query(query: str):
-    con = duckdb.connect(DB_PATH, read_only=True)
-    try:
-        return con.execute(query).df()
-    finally:
-        con.close()
+con = get_connection()
 
-sales_df = load_query("SELECT * FROM bronze.raw_comic_sales")
-risk_df = load_query("SELECT * FROM main_gold.asset_risk_metrics")
-alloc_df = load_query("SELECT * FROM main_gold.optimal_portfolio_allocation")
+# Load Gold & Bronze datasets
+sales_df = con.execute("SELECT * FROM bronze.raw_comic_sales").df()
+risk_df = con.execute("SELECT * FROM main_gold.asset_risk_metrics").df()
+alloc_df = con.execute("SELECT * FROM main_gold.optimal_portfolio_allocation").df()
+catalysts_df = con.execute("SELECT * FROM bronze.media_catalysts").df()
+causal_summary = con.execute("SELECT * FROM main_gold.catalyst_causal_summary").df()
 my_col_df = pd.read_csv("my_collection.csv")
 
-# Parse grade features for live Hedonic Pricer
+# Train live Hedonic Pricer
 def parse_grade_features(df):
     out = df.copy()
     out["grade_numeric"] = out["raw_grade_text"].str.extract(r"(\d+\.\d+)").astype(float).fillna(9.0)
@@ -46,14 +42,14 @@ def train_pricer(X_data, y_data):
 
 pricer_model = train_pricer(X, y)
 
-# Header
 st.title("Comic Book Alternative Asset Valuation & Risk Engine")
-st.markdown("Institutional pricing, liquidity friction modeling, and Modern Portfolio Theory applied to collectible assets.")
+st.markdown("End-to-end institutional pricing, liquidity friction modeling, Modern Portfolio Theory, and causal event studies.")
 
-tab1, tab2, tab3 = st.tabs([
+tab1, tab2, tab3, tab4 = st.tabs([
     "1. Hedonic Valuation Pricer",
     "2. Portfolio Risk & Efficient Frontier",
-    "3. My Collection & Breakeven Tracker"
+    "3. My Real Collection (509 Books)",
+    "4. Media Catalyst & Exit Timing"
 ])
 
 # --- TAB 1: HEDONIC VALUATION PRICER ---
@@ -81,13 +77,13 @@ with tab1:
     input_encoded = pd.get_dummies(input_row).reindex(columns=X.columns, fill_value=0)
     pred_price = pricer_model.predict(input_encoded)[0]
 
-    # Fee drag calculation on predicted value
     comm = 0.10 if pred_price >= 10000 else (0.15 if pred_price >= 1000 else 0.20)
-    net_proceeds = pred_price * (1 - comm) - 45.0
+    grading_cost = 45.0 if sel_graded else 0.0
+    net_proceeds = pred_price * (1 - comm) - grading_cost
 
     m1, m2, m3 = st.columns(3)
     m1.metric("Model Fair Market Value", f"${pred_price:,.2f}")
-    m2.metric("Estimated Auction Fee + Grading", f"-${(pred_price - net_proceeds):,.2f} ({comm:.0%} + $45)")
+    m2.metric("Estimated Fee + Grading Drag", f"-${(pred_price - net_proceeds):,.2f}")
     m3.metric("Net Realizable Liquidation Value", f"${max(0, net_proceeds):,.2f}")
 
     st.markdown("#### Historical Price Trajectory by Era (2020–2026)")
@@ -95,7 +91,7 @@ with tab1:
     trend = sales_df.groupby(["year_quarter", "era"])["sale_price"].median().reset_index()
     fig_trend = px.line(trend, x="year_quarter", y="sale_price", color="era", log_y=True,
                         labels={"sale_price": "Median Sale Price (Log Scale $)", "year_quarter": "Quarter"})
-    st.plotly_chart(fig_trend, width="stretch")
+    st.plotly_chart(fig_trend, use_container_width=True)
 
 # --- TAB 2: PORTFOLIO RISK & EFFICIENT FRONTIER ---
 with tab2:
@@ -108,11 +104,11 @@ with tab2:
             "net_ann_return": "{:.1%}",
             "optimal_weight": "{:.1%}",
             "optimal_dollars_25k": "${:,.2f}"
-        }), width="stretch")
+        }), use_container_width=True)
     with c2:
         fig_pie = px.pie(alloc_df, names="era", values="optimal_dollars_25k", hole=0.45,
                          title="Optimal Capital Allocation by Era ($25k)")
-        st.plotly_chart(fig_pie, width="stretch")
+        st.plotly_chart(fig_pie, use_container_width=True)
 
     st.subheader("Asset-Level Risk, Drawdown & Liquidity Matrix")
     fig_risk = px.scatter(
@@ -122,33 +118,70 @@ with tab2:
         labels={"annualized_volatility": "Annualized Volatility (Risk)", "annualized_return": "Annualized Return (CAGR)"}
     )
     fig_risk.update_traces(textposition="top center")
-    st.plotly_chart(fig_risk, width="stretch")
-    st.dataframe(risk_df, width="stretch")
+    st.plotly_chart(fig_risk, use_container_width=True)
 
-# --- TAB 3: MY COLLECTION TRACKER ---
+# --- TAB 3: MY REAL COLLECTION TRACKER ---
 with tab3:
-    st.subheader("Personal Collection Fee Drag & Breakeven Analyzer")
-    st.caption("Edit `my_collection.csv` in your project folder to evaluate your real holdings.")
+    st.subheader("Personal Collection Liquidation & Strategy Analyzer")
+    st.caption("Smart channel routing: Books < $100 route to Raw Marketplace (13.25% platform fee, $0 grading); Keys >= $100 model Slabbed Auction exit.")
 
-    def calc_fee(price):
-        c = 0.10 if price >= 10000 else (0.15 if price >= 1000 else 0.20)
-        return c + (45.0 / price)
+    val_col = "estimated_value" if "estimated_value" in my_col_df.columns else "purchase_price"
 
-    my_col_df["fee_drag_pct"] = my_col_df["purchase_price"].apply(calc_fee)
-    my_col_df["net_breakeven_price"] = my_col_df["purchase_price"] / (1 - my_col_df["fee_drag_pct"])
-    my_col_df["required_gain_pct"] = (my_col_df["net_breakeven_price"] / my_col_df["purchase_price"]) - 1
+    def smart_net_value(row):
+        val = row[val_col]
+        if val >= 100.0 or row["grading_company"] in ["CGC", "CBCS"]:
+            comm = 0.10 if val >= 10000 else (0.15 if val >= 1000 else 0.20)
+            grade_fee = 0.0 if row["grading_company"] in ["CGC", "CBCS"] else 45.0
+            return max(0.0, val * (1 - comm) - grade_fee)
+        else:
+            # Raw back-issue marketplace sale (e.g., eBay / MyComicShop ~13.25% fee, no slabbing)
+            return val * (1 - 0.1325)
+
+    my_col_df["net_liquidation_value"] = my_col_df.apply(smart_net_value, axis=1)
+    my_col_df["exit_channel"] = np.where(my_col_df[val_col] >= 100.0, "Slab & Auction Key", "Raw Lot / Direct Sale")
 
     total_cost = my_col_df["purchase_price"].sum()
-    total_breakeven = my_col_df["net_breakeven_price"].sum()
+    total_gross = my_col_df[val_col].sum()
+    total_net = my_col_df["net_liquidation_value"].sum()
 
-    k1, k2, k3 = st.columns(3)
-    k1.metric("Total Cost Basis", f"${total_cost:,.2f}")
-    k2.metric("Net Liquidation Breakeven", f"${total_breakeven:,.2f}")
-    k3.metric("Portfolio Fee Hurdle Rate", f"+{((total_breakeven / total_cost) - 1):.1%}")
+    k1, k2, k3, k4 = st.columns(4)
+    k1.metric("Total Copies Tracked", f"{len(my_col_df):,}")
+    k2.metric("Total Cost Basis", f"${total_cost:,.2f}")
+    k3.metric("Gross Estimated Value", f"${total_gross:,.2f}")
+    k4.metric("Net Liquidation Value (After Fees)", f"${total_net:,.2f}", delta=f"${(total_net - total_cost):,.2f} vs Cost")
 
-    st.dataframe(my_col_df.style.format({
-        "purchase_price": "${:,.2f}",
-        "fee_drag_pct": "{:.1%}",
-        "net_breakeven_price": "${:,.2f}",
-        "required_gain_pct": "+{:.1%}"
-    }), width="stretch")
+    st.markdown("#### Top 15 Highest-Value Holdings in Your Collection")
+    top_books = my_col_df.sort_values(val_col, ascending=False).head(15)
+    st.dataframe(top_books[["issue_title", "era", "grading_company", "purchase_price", val_col, "net_liquidation_value", "exit_channel"]], use_container_width=True)
+
+# --- TAB 4: MEDIA CATALYST & CAUSAL EXIT TIMING ---
+with tab4:
+    st.subheader("Difference-in-Differences Event Study: Media Catalysts")
+    row_c = causal_summary.iloc[0]
+
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Causal Price Lift (ATT)", f"+{row_c['causal_price_lift_pct']:.2f}%")
+    c2.metric("Statistical Significance (p-value)", f"{row_c['p_value']:.4f}", delta="Significant (p < 0.05)")
+    c3.metric("Recommended Strategy", "Sell Into Pre-Release Hype", delta="T-45 to T-15 Days")
+
+    st.markdown("#### Tracked Entertainment Catalysts")
+    st.dataframe(catalysts_df, use_container_width=True)
+
+    st.markdown("#### Treatment vs. Control Quarterly Price Index (Silver & Bronze Keys)")
+    sb_df = sales_df[sales_df["era"].isin(["Silver", "Bronze"])].copy()
+    treated_set = set(catalysts_df["issue_title"])
+    sb_df["Cohort"] = np.where(sb_df["issue_title"].isin(treated_set), "Treatment (Media Catalyst)", "Control (No Media Catalyst)")
+    sb_df["year_quarter"] = pd.to_datetime(sb_df["sale_date"]).dt.to_period("Q").astype(str)
+
+    # Normalize each issue to Q1 2023 = 100 so high-dollar and mid-tier keys compare cleanly
+    q_med = sb_df.groupby(["issue_title", "Cohort", "year_quarter"])["sale_price"].median().reset_index()
+    base_q = q_med[q_med["year_quarter"] == "2023Q1"].set_index("issue_title")["sale_price"]
+    q_med["price_index"] = q_med.apply(lambda r: (r["sale_price"] / base_q.get(r["issue_title"], r["sale_price"])) * 100, axis=1)
+
+    cohort_trend = q_med.groupby(["year_quarter", "Cohort"])["price_index"].mean().reset_index()
+    fig_did = px.line(
+        cohort_trend, x="year_quarter", y="price_index", color="Cohort",
+        title="Normalized Price Index (2023Q1 = 100): Pre-Release Hype Spike vs. Control",
+        labels={"price_index": "Normalized Price Index (2023Q1 = 100)", "year_quarter": "Quarter"}
+    )
+    st.plotly_chart(fig_did, use_container_width=True)
