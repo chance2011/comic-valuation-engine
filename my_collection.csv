@@ -1,5 +1,510 @@
-issue_title,era,grading_company,grade_numeric,is_signed,purchase_price,purchase_date
-X-Men #1,Silver,CGC,8.5,False,9500.00,2022-05-15
-Incredible Hulk #181,Bronze,CGC,9.4,False,5200.00,2021-11-02
-Amazing Spider-Man #300,Copper,CGC,9.8,True,1450.00,2023-03-10
-Saga #1,Modern,CGC,9.8,False,320.00,2021-08-20
+issue_title,era,grading_company,grade_numeric,is_signed,purchase_price,estimated_value,purchase_date
+Archie and His Pals in… The Peer Helping Program!,Copper,Raw,9.4,False,1.0,0.75,2024-01-01
+Creed The Next Round #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Creed The Next Round #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Creed The Next Round #3.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Creed The Next Round #4.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Turtles of Grayskull #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Turtles of Grayskull #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Turtles of Grayskull #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Batman #463.0,Copper,Raw,9.4,False,1.0,1.75,2024-01-01
+Batman Nightwalker Special Edition,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Batman Shadow of the Bat #39.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+Blackest Night Adventure Comics Featuring Superboy Prime #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Cyborg Adult Coloring Book Variant Cover #7.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+Cyborg The Techno Revolution is Now! #4.0,Modern,Raw,9.4,False,3.0,3.75,2024-01-01
+Daily Planet News Paper Special Edition No1 #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Dark Nights The Batman Who Laughs Special Edition #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+DC Universe Rebirth Justice League #5.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+Flash #7.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+JLA The Obsidian Age The Hunt for Aquaman Conclusion #75.0,Modern,Raw,9.4,False,3.95,4.7,2024-01-01
+Justice League Unlimited #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Justice League Unlimited #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Superboy Worlds Collide 3 Power Trip! #6.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+Superman #89.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+Superman Cat Grant's Revenge! #85.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+Superman in Action Comics All This and Lex Luthor II #42.0,Copper,Raw,9.4,False,1.0,1.75,2024-01-01
+Superman Man of Steel #71.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+Superman The Coming of the Supermen #1.0,Modern,Raw,9.4,False,24.99,25.74,2024-01-01
+Superman The Coming of the Supermen #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Superman The Coming of the Supermen #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Superman The Coming of the Supermen #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Superman The Coming of the Supermen #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Superman The Coming of the Supermen #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Superman The Man of Steel #31.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+Superman The Man of Steel Funeral for a Friend/7 #21.0,Modern,Raw,9.4,False,1.25,2.0,2024-01-01
+Superman/Batman #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Superman/Batman #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Teen Titans Adult Coloring Book Variant Cover #16.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+The Death of Superman,Modern,Raw,9.4,False,9.99,10.74,2024-01-01
+The Doom Patrol #1.0,Modern,Raw,9.4,False,0.75,1.5,2024-01-01
+The Flash: Brightest Day #4.0,Modern,Raw,9.4,False,2.99,8.74,2024-01-01
+The Flash: The Fastest Man Alive in the Spotlight #5.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+The Untold Legend of the Bat Man A special mpi Audio Edition #2.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Disney Gargoyles Dark Ages #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Disney Gargoyles Dark Ages #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Disney Gargoyles Dark Ages #3.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Disney Gargoyles Dark Ages #4.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Disney Gargoyles Dark Ages #5.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Disney Gargoyles Dark Ages #6.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #3.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #4.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #5.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #6.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #7.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #8.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #9.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Silverhawks #10.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Teenage Mutant Ninja Turtles The Last Ronin II Re-Evolution #1.0,Modern,Raw,9.4,False,8.99,9.74,2024-01-01
+Teenage Mutant Ninja Turtles The Last Ronin II Re-Evolution #2.0,Modern,Raw,9.4,False,8.99,9.74,2024-01-01
+Teenage Mutant Ninja Turtles The Last Ronin II Re-Evolution #3.0,Modern,Raw,9.4,False,8.99,9.74,2024-01-01
+Teenage Mutant Ninja Turtles The Last Ronin II Re-Evolution #4.0,Modern,Raw,9.4,False,8.99,9.74,2024-01-01
+Teenage Mutant Ninja Turtles The Last Ronin II Re-Evolution #5.0,Modern,Raw,9.4,False,8.99,9.74,2024-01-01
+Teenage Mutant Ninja Turtles vs. Street Fighter #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Teenage Mutant Ninja Turtles vs. Street Fighter #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Teenage Mutant Ninja Turtles vs. Street Fighter #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Teenage Mutant Ninja Turtles vs. Street Fighter #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Teenage Mutant Ninja Turtles vs. Street Fighter #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Innards #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Arcade Kings #1.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+Arcade Kings #2.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+Arcade Kings #3.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+Arcade Kings #4.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+Arcade Kings #5.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+The Walking Dead #1.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+4 #22.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+All-New All-Different Avengers to the Stars! #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Amazing Spider-man: Wakanda Forever #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Amazing Spider-man: Wakanda Forever #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Astonishing Iceman #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Astonishing Iceman #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Astonishing Iceman #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Astonishing Iceman #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Astonishing Iceman Guest-Starring Bobby's Amazing Friend Spider-Man #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Avengers A.I. Finale #12.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+Avengers: Wakanda Forever #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Bishop #1.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+Bishop #2.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+Bishop #3.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+Bishop #4.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+Bishop War College #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Bishop War College #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Bishop War College #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Bishop War College #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Bishop War College #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Bishop War College #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Black Panther #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Black Panther #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #6.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+Black Panther #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #11.0,Modern,Raw,9.4,False,3.99,8.74,2024-01-01
+Black Panther #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #14.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #15.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #15.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #16.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #16.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #17.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #18.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #166.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+Black Panther #169.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #170.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #171.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther #172.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther & The Crew #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther & The Crew #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther & The Crew #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther & The Crew #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther & The Crew #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther & The Crew #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+"Black Panther #1 ""The Crew"" Starts Now! #7.0",Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther A Nation Under Our Feet Book One #1.0,Modern,Raw,9.4,False,16.99,17.74,2024-01-01
+Black Panther and the Agents of Wakanda #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther and the Agents of Wakanda #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther and the Agents of Wakanda #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther and the Agents of Wakanda #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther and the Agents of Wakanda #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Annual #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Black Panther Legacy Klaw Stands Supreme #167.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Legacy Klaw Stands Supreme #168.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Legacy Klaw Stands Supreme Part 1 #166.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Prelude: Limited Series #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Prelude: Limited Series #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Prelude: Limited Series #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Prelude: Limited Series #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+"Black Panther The Man Without Fear! ""Storm Hunter"" Part Two! #520.0",Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+Black Panther The Mighty Avengers Variant #169.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther The Mighty Thor Variant #171.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther The Sound and the Fury #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Vs. Dead Pool #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Vs. Dead Pool #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Vs. Dead Pool #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Vs. Dead Pool #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther Vs. Dead Pool #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Black Panther World of Wakanda #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther World of Wakanda #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: Resurrxion #13.0,Modern,Raw,9.4,False,5.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #13.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #14.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #15.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #16.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #17.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #18.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #19.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: The Intergalactic Empire of Wakanda #20.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Black Panther: Venomized Villains #18.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade #1.0,Modern,Raw,9.4,False,4.99,6.74,2024-01-01
+Blade #2.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade #3.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade #5.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade #8.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade #9.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+"Blade and His New Mentor, Dracula #6.0",Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade The Final Between Blade and The Adana with Every Soul on Earth at Stake! #10.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade The Hulk-Slayer #7.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+Blade Train Heist #4.0,Modern,Raw,9.4,False,3.99,6.74,2024-01-01
+BLOODLINE DAUGHTER OF BLADE #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+BLOODLINE DAUGHTER OF BLADE #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+BLOODLINE DAUGHTER OF BLADE #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+BLOODLINE DAUGHTER OF BLADE #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Bloodline Daughter of Blade #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Captain America and The New Warriors #2.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Civil War II Sam Wilson Captain America #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Civil War II Sam Wilson Captain America #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Daredevil The Man Without Fear! #293.0,Modern,Raw,9.4,False,1.0,1.75,2024-01-01
+Fish Police Hairballs3 #3.0,Modern,Raw,9.4,False,1.25,2.0,2024-01-01
+Gambit Honor Amongst Thieves #2.0,Modern,Raw,9.4,False,4.0,2.74,2024-01-01
+Gambit Thief Vs. Vampire Hunter 'Nuff Said! #4.0,Modern,Raw,9.4,False,5.0,2.74,2024-01-01
+Ghost Rider & Blaze Spirits of Vengeance #2.0,Modern,Raw,9.4,False,1.75,2.5,2024-01-01
+Guardians of the Galaxy Grounded #16.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Infinity Warps Ghost Panther #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Infinity Warps Ghost Panther #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Invincible Ironman #2.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+Invincible Ironman #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+KILLMONGER #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+KILLMONGER #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+KILLMONGER #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+KILLMONGER #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+KILLMONGER #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Marvel Action Black Panther #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Marvel Action Black Panther #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Marvel Action Black Panther #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Marvel Action Black Panther #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Marvel Action Black Panther #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Marvel Action Black Panther #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+MARVEL VOICES WAKANDA FOREVER #1.0,Modern,Raw,9.4,False,5.99,6.74,2024-01-01
+Marvel's Voices X-men #1.0,Modern,Raw,9.4,False,6.99,7.74,2024-01-01
+Miles Morales: Spider-man #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #10.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Miles Morales: Spider-man #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #13.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #14.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Miles Morales: Spider-man #15.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl - Legacy Fantastic Three #27.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl - Legacy Fantastic Three #28.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl - Legacy Fantastic Three #29.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl - Legacy Fantastic Three #26.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl - Legacy Fantastic Three Part 1 #25.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and ? #24.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #1.0,Modern,Raw,9.4,False,3.0,3.75,2024-01-01
+Moon Girl and Devil Dinosaur #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #13.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #14.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #15.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #16.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #17.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #18.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #19.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #20.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #21.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #22.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #31.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #32.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #32.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #33.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #34.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #35.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #36.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #37.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #38.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #39.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #40.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #41.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #42.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #43.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #43.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #44.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #45.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #46.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur #47.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur - IFUEKO #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur - IFUEKO #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur - IFUEKO #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur - IFUEKO #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Devil Dinosaur - IFUEKO #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+"Moon Girl and Devil Dinosaur ""Partners No More"" #23.0",Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Moon Girl and Reintroducing Devil Dinosaur Your New Fantastic Four #30.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+New Avengers A Marvel Comics Event Civil War #25.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+NYX #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+NYX From the Ashes--A New Beginning! #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+NYX Synch vs. Prodigy A Battle to the Death #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+RIRI WILLIAMS IRONHEART #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+RIRI WILLIAMS IRONHEART #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Rise of the Black Panther #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Rise of the Black Panther #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Rise of the Black Panther #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Rise of the Black Panther #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Rise of the Black Panther #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Runaways #1.0,Modern,Raw,9.4,False,1.0,0.75,2024-01-01
+Secret Avengers #21.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Invasion Black Panther #41.0,Modern,Raw,9.4,False,5.99,3.74,2024-01-01
+Secret Warps Part 3 Ghost Panther #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Secret Warriors #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors #3.0,Modern,Raw,9.4,False,7.99,8.74,2024-01-01
+Secret Warriors #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors - Legacy vs. Mr. Sinister! #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors - Legacy vs. Mr. Sinister! #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors - Legacy vs. Mr. Sinister! #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Secret Warriors - Legacy vs. Mr. Sinister! #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Shuri #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+SILVER SURFER GHOST LIGHT #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+SILVER SURFER GHOST LIGHT #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+SILVER SURFER GHOST LIGHT #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Silver Surfer Ghost Light #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Silver Surfer Ghost Light #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Spider Punk Arms Race #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Spider Punk Arms Race #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Spider Punk Arms Race #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Spider Punk Arms Race #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Spider Punk Arms Race #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Spider Punk Arms Race #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Spider-Girl #71.0,Modern,Raw,9.4,False,2.99,3.74,2024-01-01
+Star Trek Deep Space Nine DS9… Sucked Through the Wormhole! #1.0,Modern,Raw,9.4,False,1.99,2.74,2024-01-01
+Starwars Thrawn Alliances #1.0,Modern,Raw,9.4,False,5.99,6.74,2024-01-01
+Starwars Thrawn Alliances #4.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,37.48,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,37.48,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,14.99,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,14.99,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.0,2024-01-01
+Storm #1.0,Modern,Raw,9.4,False,4.99,5.0,2024-01-01
+Storm #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #8.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #9.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #10.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+STORM & THE BROTHERHOOD OF MUTANTS #1.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+STORM & THE BROTHERHOOD OF MUTANTS #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+STORM & THE BROTHERHOOD OF MUTANTS #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant Guest Starring the Sorcerer Supreme #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant Guest Starring the Sorcerer Supreme #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Earth's Mightiest Mutant Shadows of Tomorrow #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm Earth's Mightiest Mutant Shadows of Tomorrow #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm Lifedream A Marvel Voices Special #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm Lifedream A Marvel Voices Special #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm Lifedream A Marvel Voices Special #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm Lifedream A Marvel Voices Special #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Storm Thunder War Concludes #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Storm Thunder War Concludes #12.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Tales of the Marine Corps Semper Fi' #1.0,Modern,Raw,9.4,False,0.75,1.5,2024-01-01
+The 'Nam #5.0,Modern,Raw,9.4,False,0.75,1.5,2024-01-01
+The 'Nam #15.0,Modern,Raw,9.4,False,0.75,1.5,2024-01-01
+The Call of Duty The Precinct #3.0,Modern,Raw,9.4,False,2.25,3.0,2024-01-01
+The End Miles Morales #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+The Future Begins Here! Marvel Point One #1.0,Modern,Raw,9.4,False,5.99,6.74,2024-01-01
+The Marvel Masterpiece Collection Book one of four #1.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+The Road to Civil War II Invincible Ironman #7.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+The Road to Civil War II Invincible Ironman #11.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+The Strangest Heros of All! Wolverine and the X-men #20.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+The Uncanny X-men Phalanx Covenant Generation Next Part 1 #316.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+The Uncanny X-men Phalanx Covenant Generation Next Part 3 #317.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+Ultimate Black Panther #1.0,Modern,Raw,9.4,False,5.99,6.74,2024-01-01
+Ultimate Black Panther #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #3.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #4.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #5.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #6.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #7.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #8.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #8.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #8.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #9.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #9.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #9.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #10.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #11.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #12.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #13.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #14.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #15.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #16.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #17.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #18.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #19.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #20.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #21.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #22.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #23.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate Black Panther #24.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Ultimate X men Blockbuster: Part 4 #37.0,Modern,Raw,9.4,False,2.25,3.0,2024-01-01
+Wakanda #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+Wakanda #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Wakanda #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Wakanda #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Weapon X Kane Agent Jackson,Modern,Raw,9.4,False,2.25,3.0,2024-01-01
+Wolverine #76.0,Modern,Raw,9.4,False,1.75,2.5,2024-01-01
+Wolverine #77.0,Modern,Raw,9.4,False,1.75,2.5,2024-01-01
+Wolverine Also: Crossbones | Ghost Rider and Typhoid Mary Also: Iron Fist #129.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+Wolverine Also: Speedball #127.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+Wolverine Gambit Victims #1.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+Wolverine in the Clutches of Cyber #80.0,Modern,Raw,9.4,False,1.75,2.5,2024-01-01
+Wolverine Where Walks a Sentinel! #72.0,Modern,Raw,9.4,False,1.75,2.5,2024-01-01
+X Factor Gathering the Hounds #122.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+X Factor Rhapsody of Death #79.0,Modern,Raw,9.4,False,1.25,2.0,2024-01-01
+X-men #27.0,Modern,Raw,9.4,False,1.25,2.0,2024-01-01
+X-men '97 #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men '97 #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+X-men '97 #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+X-men '97 #4.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+X-men 2099 A Startling New Chapter in Mutant History #8.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+X-men 2099 She's Back! La Lunatica! #10.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+X-men 2099 The Secret of Xi'an #9.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+X-men Adventures #15.0,Modern,Raw,9.4,False,1.75,2.5,2024-01-01
+X-men Adventures Sinister Ceremonies #1.0,Modern,Raw,9.4,False,1.25,2.0,2024-01-01
+X-men Adventures Thieves and Assassins #6.0,Modern,Raw,9.4,False,1.25,2.0,2024-01-01
+X-men Alpha A New World! A New Beginning #1.0,Modern,Raw,9.4,False,3.95,4.7,2024-01-01
+X-men Deluxe: The Astonishing X-men #2.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-men Deluxe: The Uncanny X-men Legion Quest Part 3 of Four #321.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-men Deluxe: Wolverine #89.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-men Deluxe: X-men #39.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-men Deluxe: X-men Big Trouble in Little Italy Starring the X-Babies #47.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-men Deluxe: X-men Divided Minds #48.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-men Deluxe: X-men Legion Quest Part 4 of Four #41.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-men Deluxe: X-men The Totally Unexpected Return of the X-Babies #46.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+X-MEN LEGENDS EVERY FAVORITE ERA #5.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+X-MEN LEGENDS EVERY FAVORITE ERA #6.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+X-men Phalanx Covenant Generation Next Part 2 #36.0,Modern,Raw,9.4,False,2.95,3.7,2024-01-01
+X-men United #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men United #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men United #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men United #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men United #3.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men United Open Warfare with Captain America #2.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men vs Agents of Atlas #1 #1.0,Modern,Raw,9.4,False,3.99,15.74,2024-01-01
+X-men: The Early Years #3.0,Modern,Raw,9.4,False,1.5,2.25,2024-01-01
+X-men: Wakanda Forever #1.0,Modern,Raw,9.4,False,4.99,5.74,2024-01-01
+X-men: X Man #6.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+Niobe - She is Life #2.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Niobe - She is Life #3.0,Modern,Raw,9.4,False,3.99,4.74,2024-01-01
+Captain N The Game Master #2.0,Modern,Raw,9.4,False,1.95,2.7,2024-01-01
+Solar Man of the Atom #29.0,Modern,Raw,9.4,False,2.25,3.0,2024-01-01
+Solar Man of the Atom #30.0,Modern,Raw,9.4,False,2.25,3.0,2024-01-01
+Valiant Vision Starter Kit #1.0,Modern,Raw,9.4,False,2.25,3.0,2024-01-01
