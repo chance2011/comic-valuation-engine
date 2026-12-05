@@ -1,0 +1,15 @@
+# Python & Conda
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# DuckDB & dbt artifacts
+*.duckdb
+*.duckdb.wal
+comic_models/target/
+comic_models/dbt_packages/
+comic_models/logs/
+
+# macOS
+.DS_Store
