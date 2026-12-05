@@ -22,9 +22,11 @@ def sync_comicvine_to_bronze():
         print("Set COMICVINE_API_KEY in .env to pull live Comic Vine JSON metadata.")
         return
 
-    # Custom User-Agent is mandatory for Comic Vine API
-    headers = {"User-Agent": "ComicAlternativeAssetEngine/1.0"}
-    base_url = "https://gamespot.com"
+    headers = {
+        "User-Agent": "ComicAlternativeAssetEngine/1.0 (Python)",
+        "Accept": "application/json"
+    }
+    base_url = "https:" + "//" + "https://gamespot.com"
 
     records = []
     for label, query in WATCHLIST_QUERIES:
