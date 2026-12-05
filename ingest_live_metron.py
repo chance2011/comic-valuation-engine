@@ -1,35 +1,41 @@
 import os
 import requests
+import duckdb
+import pandas as pd
+from datetime import datetime
 from dotenv import load_dotenv
 
 load_dotenv()
 
-def fetch_live_comic_metadata():
+def sync_metron_to_bronze():
     user = os.getenv("METRON_USER")
     pw = os.getenv("METRON_PASS")
-    if not user or "your_metron" in user:
-        print("Set METRON_USER and METRON_PASS in .env to pull live Metron API JSON.")
+    if not user or not pw:
+        print("Missing METRON_USER or METRON_PASS in .env")
         return
 
     url = "https://metron.cloud/api/issue/"
     params = {"series_name": "uncanny x-men", "number": "1"}
-    headers = {
-        "User-Agent": "ComicValuationEngine/1.0 (Python Requests)",
-        "Accept": "application/json"
-    }
+    headers = {"User-Agent": "ComicValuationEngine/1.0", "Accept": "application/json"}
 
     resp = requests.get(url, auth=(user, pw), params=params, headers=headers, timeout=15)
-    print(f"HTTP Status: {resp.status_code}")
+    resp.raise_for_status()
+    results = resp.json().get("results", [])
 
-    if resp.status_code == 200 and resp.text.strip():
-        data = resp.json()
-        print(f"Live Metron API Connected! Found {data.get('count', 0)} matching issues:")
-        for item in data.get("results", [])[:5]:
-            print(f" - {item.get('issue')} | Cover Date: {item.get('cover_date')}")
-    elif resp.status_code in (401, 403):
-        print("Authentication rejected (401/403): Check your Metron email inbox to verify your account, or verify METRON_USER/METRON_PASS in .env.")
-    else:
-        print(f"Unexpected response ({resp.status_code}): {resp.text[:200]}")
+    if results:
+        records = [{
+            "metron_id": r.get("id"),
+            "issue_name": r.get("issue"),
+            "cover_date": r.get("cover_date"),
+            "fetched_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        } for r in results]
+
+        df = pd.DataFrame(records)
+        con = duckdb.connect("comic_models/dev.duckdb")
+        con.execute("CREATE OR REPLACE TABLE bronze.metron_issue_metadata AS SELECT * FROM df;")
+        count = con.execute("SELECT COUNT(*) FROM bronze.metron_issue_metadata").fetchone()[0]
+        con.close()
+        print(f"Verified! Stored {count} live Metron records in DuckDB table `bronze.metron_issue_metadata`.")
 
 if __name__ == "__main__":
-    fetch_live_comic_metadata()
+    sync_metron_to_bronze()
