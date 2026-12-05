@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: stg_comic_sales
+    description: "Cleaned Silver layer comic sales with standardized grading attributes."
+    columns:
+      - name: sale_id
+        tests:
+          - unique
+          - not_null
+      - name: grade_numeric
+        tests:
+          - not_null
+      - name: grading_company
+        tests:
+          - accepted_values:
+              values: ['CGC', 'CBCS', 'Raw']
+
+  - name: fact_comic_valuations
+    description: "Gold analytics-ready table for hedonic valuation modeling."
+    columns:
+      - name: sale_id
+        tests:
+          - unique
+          - not_null
+      - name: scarcity_index
+        tests:
+          - not_null
+      - name: sale_price
+        tests:
+          - not_null
