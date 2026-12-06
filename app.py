@@ -103,7 +103,7 @@ with batch_col:
             if admin_pin != expected_pin:
                 st.error("Invalid Admin PIN — demo visitors cannot modify your live collection.")
             else:
-                froscanner import append_batch_to_collection
+                from cover_scanner import append_batch_to_collection
                 total_books, added_cnt = append_batch_to_collection(edited_df.to_dict("records"))
                 st.session_state["scan_batch"] = []
                 st.success(f"Batch saved! Added {added_cnt} new copy/copies. Total collection: {total_books} books.")
