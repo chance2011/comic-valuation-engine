@@ -225,7 +225,7 @@ try:
         st.info("No headlines matched that filter yet. Click Refresh Live News or switch to All Live Headlines.")
     else:
         for _, row in news_df.iterrows():
-        badge = "🔥 **PORTFOLIO MATCH**" if row["is_portfolio_match"] else "🗞️ Industry"
+            badge = "🔥 **PORTFOLIO MATCH**" if row["is_portfolio_match"] else "🗞️ Industry"
             st.markdown(f"{badge} | `{row['source']}` | Tags: **{row['collection_tags']}**")
             st.markdown(f"#### [{row['title']}]({row['url']})")
             if row.get("summary"):
