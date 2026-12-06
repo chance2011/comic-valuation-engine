@@ -26,12 +26,14 @@ def classify_era(cover_date: str) -> str:
     return "Modern"
 
 def extract_cover_text(image_file) -> list:
-    import easyocr
+    from rapidocr_onnxruntime import RapidOCR
     img = Image.open(image_file).convert("RGB")
     img_np = np.array(img)
-    reader = easyocr.Reader(["en"], gpu=False, verbose=False)
-    lines = reader.readtext(img_np, detail=0)
-    return [line.strip() for line in lines if len(line.strip()) >= 1]
+    engine = RapidOCR()
+    result, _ = engine(img_np)
+    if not result:
+        return []
+    return [item[1].strip() for item in result if len(item[1].strip()) >= 1]
 
 def lookup_metron_issue(series_query: str, issue_num: str = "") -> list:
     user = os.getenv("METRON_USER")
