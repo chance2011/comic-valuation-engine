@@ -197,3 +197,39 @@ except Exception:
     st.sidebar.info("Metron REST API: Ready (Run ingest_live_metron.py)")
 st.sidebar.info("Personal Inventory: Verified Real CSV (509 Copies)")
 st.sidebar.caption("Market Series (2020–2026): Calibrated Econometric Benchmark")
+
+st.markdown("---")
+st.header("📰 Live Comics & Collectibles Industry News Feed")
+col_n1, col_n2 = st.columns([3, 1])
+with col_n1:
+    filter_mode = st.radio(
+        "Filter Headlines:",
+        ["All Live Headlines", "Portfolio & Catalyst Matches Only"],
+        horizontal=True
+    )
+with col_n2:
+    if st.button("🔄 Refresh Live News"):
+        import subprocess, sys
+        subprocess.run([sys.executable, "ingest_comic_news.py"], check=False)
+        st.rerun()
+
+try:
+    _ncon = duckdb.connect("comic_models/dev.duckdb", read_only=True)
+    news_df = _ncon.execute("SELECT * FROM bronze.comic_industry_news").df()
+    _ncon.close()
+
+    if filter_mode == "Portfolio & Catalyst Matches Only":
+        news_df = news_df[news_df["is_portfolio_match"] == True]
+
+    if news_df.empty:
+        st.info("No headlines matched that filter yet. Click Refresh Live News or switch to All Live Headlines.")
+    else:
+        for _, row in news_df.iterrows():
+            badge = "🔥 **PORTFOLCH**" if row["is_portfolio_match"] else "🗞️ Industry"
+            st.markdown(f"{badge} | `{row['source']}` | Tags: **{row['collection_tags']}**")
+            st.markdown(f"#### [{row['title']}]({row['url']})")
+            if row.get("summary"):
+                st.caption(row["summary"])
+            st.divider()
+except Exception as e:
+    st.warning(f"Run `python ingest_comic_news.py` first to populate live news ({e}).")
