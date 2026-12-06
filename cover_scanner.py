@@ -1,5 +1,7 @@
 import os
 import re
+import io
+import base64
 import requests
 import duckdb
 import pandas as pd
@@ -25,9 +27,12 @@ def classify_era(cover_date: str) -> str:
         pass
     return "Modern"
 
-def extract_cover_text(image_file) -> list:
+def extract_cover_text(image_source) -> list:
     from rapidocr_onnxruntime import RapidOCR
-    img = Image.open(image_file).convert("RGB")
+    if isinstance(image_source, bytes):
+        img = Image.open(io.BytesIO(image_source)).convert("RGB")
+    else:
+        img = Image.open(image_source).convert("RGB")
     img_np = np.array(img)
     engine = RapidOCR()
     result, _ = engine(img_np)
@@ -53,43 +58,6 @@ def lookup_metron_issue(series_query: str, issue_num: str = "") -> list:
         return resp.json().get("results", [])[:5]
     except Exception:
         return []
-
-def append_comic_to_collection(
-    issue_title: str,
-    era: str,
-    purchase_price: float,
-    estimated_value: float,
-    quantity: int = 1,
-    grade_est: str = "Near Mint/Mint"
-):
-    csv_path = "my_collection.csv"
-    df = pd.read_csv(csv_path)
-    next_id = int(df["collection_id"].max()) + 1 if "collection_id" in df.columns and not df.empty else len(df) + 1
-
-    new_rows = []
-    for i in range(quantity):
-        row = {col: None for col in df.columns}
-        if "collection_id" in row:
-            row["collection_id"] = next_id + i
-        if "issue_title" in row:
-            row["issue_title"] = issue_title
-        if "era" in row:
-            row["era"] = era
-        if "grade_estimate" in row:
-            row["grade_estimate"] = grade_est
-        if "purchase_price" in row:
-            row["purchase_price"] = round(float(purchase_price), 2)
-        if "estimated_value" in row:
-            row["estimated_value"] = round(float(estimated_value), 2)
-        new_rows.append(row)
-
-    updated_df = pd.concat([df, pd.DataFrame(new_rows)], ignore_index=True)
-    updated_df.to_csv(csv_path, index=False)
-
-    con = duckdb.connect("comic_models/dev.duckdb")
-    con.execute("CREATE OR REPLACE TABLE bronze.my_personal_collection AS SELECT * FROM updated_df;")
-    con.close()
-    return len(updated_df)
 
 def append_batch_to_collection(items: list):
     csv_path = "my_collection.csv"
