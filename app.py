@@ -57,7 +57,7 @@ with cam_col:
             if st.button("➕ Scan Selected Files into Batch"):
                 with st.spinner("Running batch OCR & Metron lookup..."):
                     from cover_scanner import extract_cover_text, lookup_metron_issue, classify_era
-                    for in uploads[:slots_left]:
+                    for f in uploads[:slots_left]:
                         lines = extract_cover_text(f)
                         series = next((t for t in lines if len(t) > 3 and not t.isdigit()), f.name.rsplit(".", 1))
                         num = next((t.lstrip("#") for t in lines if re.match(r"^#?\d+$", t)), "1")
