@@ -233,3 +233,41 @@ try:
             st.divider()
 except Exception as e:
     st.warning(f"Run `python ingest_comic_news.py` first to populate live news ({e}).")
+
+st.markdown("---")
+st.header("📸 Mac Camera & Cover Scan Collector")
+st.caption("Snap a photo with your Mac camera or upload a cover scan to OCR text, verify against Metron API, and log new purchases.")
+
+scan_mode = st.radio("Capture Method:", ["Mac Camera Snapshot", "Upload Cover Scan / Photo"], horizontal=True)
+img_input = st.camera_input("Align comic cover in frame") if scan_mode == "Mac Camera Snapshot" else st.file_uploader("Upload cover image (JPG/PNG)", type=["jpg", "jpeg", "png"])
+
+if img_input is not None:
+    if st.button("🔍 Scan Cover Text & Query Metron"):
+        with st.spinner("Running local OCR on cover image..."):
+            from cover_scanner import extract_cover_text, lookup_metron_issue, classify_era
+            detected = extract_cover_text(img_input)
+            st.session_state["ocr_lines"] = detected
+            guess_series = next((t for t in detected if len(t) > 3 and not t.isdigit()), "")
+            guess_num = next((t.lstrip("#") for t in dete if re.match(r"^#?\d+$", t)), "1")
+            st.session_state["scan_series"] = guess_series
+            st.session_state["scan_num"] = guess_num
+            st.session_state["metron_hits"] = lookup_metron_issue(guess_series, guess_num)
+
+if "ocr_lines" in st.session_state:
+    st.info(f"Detected Cover Text: {', '.join(st.session_state['ocr_lines'][:8])}")
+
+with st.form("add_scanned_comic_form"):
+    c1, c2, c3 = st.columns([2, 1, 1])
+    title_in = c1.text_input("Comic Title & Issue", value=f"{st.session_state.get('scan_series', '')} #{st.session_state.get('scan_num', '1')}".strip())
+    era_in = c2.selectbox("Era", ["Modern", "Copper", "Bronze", "Silver", "Golden"])
+    qty_in = c3.number_input("Copies", min_value=1, max_value=20, value=1)
+
+    c4, c5, c6 = st.columns(3)
+    cost_in = c4.number_input("Purchase Price ($)", min_value=0.0, value=4.99, step=0.50)
+    val_in = c5.number_input("Estimated Value ($)", min_value=0.0, value=5.74, step=0.50)
+    grade_in = c6.selectbox("Condition / Grade", ["Near Mint/Mint", "Very Fine", "CGC 9.8", "CGC 9.6", "CGC 9.4"])
+
+    if st.form_submit_button("💾 Add Comic to My Collection & DuckDB"):
+        from cover_scanner import append_comic_to_clection
+        total_books = append_comic_to_collection(title_in, era_in, cost_in, val_in, int(qty_in), grade_in)
+        st.success(f"Saved '{title_in}'! Your personal collection now tracks {total_books} total copies across CSV & DuckDB.")
