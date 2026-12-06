@@ -88,3 +88,36 @@ def append_comic_to_collection(
     con.execute("CREATE OR REPLACE TABLE bronze.my_personal_collection AS SELECT * FROM updated_df;")
     con.close()
     return len(updated_df)
+
+def append_batch_to_collection(items: list):
+    csv_path = "my_collection.csv"
+    df = pd.read_csv(csv_path)
+    next_id = int(df["collection_id"].max()) + 1 if "collection_id" in df.columns and not df.empty else len(df) + 1
+
+    new_rows = []
+    for item in items:
+        qty = max(1, int(item.get("Copies", 1)))
+        for _ in range(qty):
+            row = {col: None for col in df.columns}
+            if "collection_id" in row:
+                row["collection_id"] = next_id
+            if "issue_title" in row:
+                row["issue_title"] = str(item.get("Comic Title & Issue", "")).strip()
+            if "era" in row:
+                row["era"] = item.get("Era", "Modern")
+            if "grade_estimate" in row:
+                row["grade_estimate"] = item.get("Grade", "Near Mint/Mint")
+            if "purchase_price" in row:
+                row["purchase_price"] = round(float(item.get("Cost ($)", 0.0)), 2)
+            if "estimated_value" in row:
+                row["estimated_value"] = round(float(item.get("Value ($)", 0.0)), 2)
+            new_rows.append(row)
+            next_id += 1
+
+    updated_df = pd.concat([df, pd.DataFrame(new_rows)], ignore_index=True)
+    updated_df.to_csv(csv_path, index=False)
+
+    con = duckdb.connect("comic_models/dev.duckdb")
+    con.execute("CREATE OR REPLACE TABLE bronze.my_personal_collection AS SELECT * FROM updated_df;")
+    con.close()
+    return len(updated_df), len(new_rows)
