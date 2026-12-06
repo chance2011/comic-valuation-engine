@@ -141,7 +141,7 @@ with cam_col:
         cam_img = st.camera_input("Align cover in frame")
         if cam_img is not None and st.button("➕ Scan & Add to Batch"):
             with st.spinner("Running OCR & Metron lookup..."):
-                from cover_scanneimport extract_cover_text, lookup_metron_issue, classify_era
+                from cover_scanner import extract_cover_text, lookup_metron_issue, classify_era
                 lines = extract_cover_text(cam_img)
                 series = next((t for t in lines if len(t) > 3 and not t.isdigit()), "Scanned Comic")
                 num = next((t.lstrip("#") for t in lines if re.match(r"^#?\d+$", t)), "1")
